@@ -1,7 +1,7 @@
 
 # Configuration de l'assistant conversationnel
 
-OLLAMA_URL = "http://localhost:11434/api"
+OLLAMA_URL = "http://127.0.0.1:11434/api"
 
 DEFAULT_MODEL = "llama3.2"
 

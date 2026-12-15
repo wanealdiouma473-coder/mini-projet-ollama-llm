@@ -9,6 +9,7 @@ __pycache__/
 
 # Configuration locale
 .env
+data/
 
 # Fichiers système
 .DS_Store
